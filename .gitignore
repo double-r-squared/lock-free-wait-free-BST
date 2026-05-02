@@ -1,0 +1,16 @@
+# Nutshell — local server state and API key
+.nutshell-api-key
+.nutshell-server.pid
+.nutshell-server.log
+
+# Build outputs
+build/
+*.o
+*.obj
+*.dSYM/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
